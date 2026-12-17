@@ -1,6 +1,6 @@
 # mltrack
 
-**CLI for AI model inventory and compliance tracking; maps to NIST AI RMF, ISO 42001, and SR 11-7 behind a fail-closed CI gate.**
+**CLI for AI model inventory and compliance tracking; maps to NIST AI RMF and SR 11-7 behind a fail-closed CI gate.**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
@@ -20,7 +20,7 @@ Spreadsheets lose owners, review dates, and which models are actually deployed. 
 
 ## Regulatory alignment
 
-[NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) · [SR 11-7, superseded by SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm) · [ISO 42001](https://www.iso.org/standard/81230.html)
+[NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) · [SR 11-7, superseded by SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm)
 
 ### NIST AI Risk Management Framework (AI RMF)
 
