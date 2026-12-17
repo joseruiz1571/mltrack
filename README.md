@@ -20,7 +20,7 @@ Spreadsheets lose owners, review dates, and which models are actually deployed. 
 
 ## Regulatory alignment
 
-[NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) · [SR 11-7](https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm) · [ISO 42001](https://www.iso.org/standard/81230.html)
+[NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) · [SR 11-7, superseded by SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm) · [ISO 42001](https://www.iso.org/standard/81230.html)
 
 ### NIST AI Risk Management Framework (AI RMF)
 
@@ -36,6 +36,8 @@ Spreadsheets lose owners, review dates, and which models are actually deployed. 
 | **MANAGE 2.3** - Risk monitoring | Overdue review alerts | Proactive notification of governance gaps |
 
 ### Federal Reserve SR 11-7 (Model Risk Management)
+
+The Federal Reserve replaced SR 11-7 with [SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm) in April 2026. This table maps to the SR 11-7 text mltrack was built against and has not been re-mapped.
 
 SR 11-7 requires banks to maintain "a comprehensive set of models in use across the organization."
 
